@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up Dashboard</title>
+    <link rel="icon" href="https://fav.farm/🍀">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header style="top: 0; text-align: center;"><h1>Sign Up Dashboard</h1></header>
+    <div class="cards">
+        <div class="card">
+            <h2>🚀 Sign Up</h2>
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Best Email">
+            <button onclick="sendData()">Sign Up (POST)</button>
+        </div>
+        <div class="card">
+            <h3>👥 Signed Up Users (SQL Database)</h3>
+            <button onclick="fetchUsers()">Update List (FETCH)</button>
+            <ul id="users-list" style="text-align: center;"><small>Nothing here yet...</small></ul>
+        </div>
+    </div>
+    <footer style="height: 35px; bottom: 0; position: fixed;"><h4>&copy;2026</h6></footer>
+</body>
+</html>

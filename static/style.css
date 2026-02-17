@@ -1,0 +1,73 @@
+body { 
+    font-family: "SN Pro", sans-serif;
+    background-color: #d2e4c4; 
+    margin: 0 auto;
+}
+.card { 
+    background: #e4e9b2; 
+    padding: 20px; 
+    border-radius: 15px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    margin-bottom: 20px; 
+    font-family: "SN Pro", sans-serif;
+}
+
+.cards{
+    margin: 0 auto;
+    margin-top: 150px;
+    max-width: 600px;  
+    padding: 20px; 
+}
+
+input { 
+    width: 96%; 
+    padding: 10px; 
+    margin: 5px 0; 
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+    font-family: "SN Pro", sans-serif;
+}
+
+button { 
+    background-color: #a0bba2; 
+    color: white; border: none; 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 10px; width: 100%; 
+    font-family: "SN Pro", sans-serif;
+}
+
+button:hover { 
+    background-color: #88aa8a; 
+}
+ul { 
+    list-style-type: none; 
+    padding: 0; 
+}
+li { 
+    background: #fff; 
+    border-bottom: 1px solid #eee; 
+    padding: 10px;
+    display: flex; 
+    border-radius: 2px;
+    justify-content: space-between; 
+}
+h3, h2 {
+    color: #686a62;
+}
+h1 {
+    margin: 0;
+    margin-top: 7px;
+    font-size: 25px;
+}
+h4{
+    margin-top: 7px;
+    margin-left: 10px;
+}
+header, footer{
+    background-color: #3b543d;
+    color: #e4e9b2;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+}
